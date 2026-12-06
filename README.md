@@ -1,90 +1,86 @@
 <h1 align="center">Hi 👋, I'm Yash Singh</h1>
-<h3 align="center">A passionate Computer Science Engineering student with a strong passion for technology and refined problem-solving skills.</h3>
+<h3 align="center">AI Engineer building enterprise Generative AI: agentic workflows, RAG and knowledge graphs</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yash-vrdhan&label=Profile%20views&color=0e75b6&style=flat" alt="yashsingh14" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yash-vrdhan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://linkedin.com/in/yash-singh14"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/yash_Vrdhn"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="mailto:yashs3326@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p align="left"> <a href="https://twitter.com/yash_Vrdhn" target="blank"><img src="https://img.shields.io/twitter/follow/yash_Vrdhn?logo=twitter&style=for-the-badge" alt="yashsingh14" /></a> </p>
+- 💼 Software Developer (AI Solutions) at **Cognida.ai**, Hyderabad, building enterprise Generative AI solutions
+- 🔭 Currently working on **A.G.E.N.T.**, a multi-agent governance and compliance platform, and **Lattice**, a browser-first vector search engine
+- 🌱 Currently exploring **agentic RAG, knowledge graphs, LLM evaluation and vector search internals**
+- 💬 Ask me about **multi-agent systems, RAG, LangGraph, AutoGen, Azure AI, FastAPI, Kubernetes**
+- 📫 Reach me at **yashs3326@gmail.com**
 
-- 🔭 I’m currently working on **Tripti | Meal Prediction Model for Food Waste Reduction**
+## 🚀 What I do
 
-- 🌱 I’m currently learning **Machine Learning, Data Analysis, Full-Stack Development**
+- Built a **temporal, incremental Knowledge Graph** system that turns unstructured data into structured semantic graphs
+- Enhanced the **Assist V3 RAG platform** with agentic retrieval and multimodal input/output, cutting chat time-to-first-token from ~14s to 5–6s
+- Built an **enterprise knowledge management platform** on Azure AI Search, Azure OpenAI, Azure AI Foundry, Microsoft Graph and LangGraph
+- Deploy and maintain AI services on **Azure Kubernetes Service** and **Google Cloud Run**
 
-- 👨‍💻 All of my projects are available at [https://github.com/yash-vrdhan](https://github.com/yash-vrdhan)
+## 📌 Featured projects
 
-- 💬 Ask me about **C++, Java, Python, SQL, MongoDB, Express.js, React.js, Node.js, Bootstrap**
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**A.G.E.N.T.**](https://github.com/PranayBhatnagar/A.G.E.N.T.) | Multi-agent platform that automates government procurement invoice audits, combining LLM reasoning with deterministic GST and GFR compliance checks. Parallel agent orchestration cut processing time by 30–40%. | Python, Google ADK, ChromaDB, Hybrid RAG, Cloud Run |
+| [**Lattice**](https://github.com/yash-vrdhan/lattice) | Browser-first vector search engine with modular storage and retrieval, exact cosine similarity search, and HNSW and WebAssembly planned. *In progress.* | CMake, WebAssembly (planned) |
+| [**Aetheria_workspace**](https://github.com/yash-vrdhan/Aetheria_workspace) | Recent work, see the repo | |
+| [**ghostChat**](https://github.com/yash-vrdhan/ghostChat) | See the repo | |
+| [**apicrafter**](https://github.com/yash-vrdhan/apicrafter) | See the repo | |
 
-- 📫 How to reach me **yashs3326@gmail.com**
+<details>
+<summary>Earlier projects</summary>
 
-- 📄 Know about my experiences [linkedin.com/in/yash-singh14/](https://linkedin.com/in/yash-singh14/)
+- [**Tripti / Poshan**](https://github.com/yash-vrdhan/Poshan-food_prediction): Python ML model for hostel meal demand prediction to reduce food waste
+- [**Way2Heal**](https://github.com/yash-vrdhan/HealthCareSite): MERN healthcare website with RESTful APIs
+- [**EcoGuard**](https://github.com/Janvee-S/EcoGuard): hackathon project, dashboard in [EcoGuardDashboard](https://github.com/yash-vrdhan/EcoGuardDashboard)
 
-<h3 align="left">Connect with me:</h3>
+</details>
+
+## 🛠 Tech stack
+
+- **Languages & backend:** Python, SQL, FastAPI, REST, WebSockets, Webhooks
+- **Generative & agentic AI:** Multi-agent systems, agentic RAG, tool/function calling, multimodal AI, knowledge graphs, LLM evaluation
+- **Frameworks:** LangGraph, Microsoft AutoGen, LangChain, Google ADK, Agno, Transformers
+- **Azure:** Azure OpenAI, Azure AI Search, Azure AI Foundry, Microsoft Graph, AKS
+- **Data:** PostgreSQL, MongoDB, Redis, CouchDB, ChromaDB
+- **DevOps:** Docker, Kubernetes, GitHub Actions, CI/CD, Google Cloud Run, LLMOps
+
 <p align="left">
-<a href="https://twitter.com/yash_Vrdhn" target="blank"><img align="center" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="yashsingh14" height="60" width="80" /></a>
-<a href="https://linkedin.com/in/yash-singh14" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="yashsingh14" height="60" width="80" /></a>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="azure" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="kubernetes" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="google cloud" width="45" height="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="45" height="45"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/> </a> 
-<a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="50" height="50"/> </a> 
-<a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/> </a> 
-<a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/> </a> 
-<a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50" height="50"/> </a> 
-<a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50" height="50"/> </a> 
-<a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="50" height="50"/> </a> 
-<a href="https://www.w3schools.com/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/> </a> 
-</p>
+## 📝 Education & certifications
 
-<h3 align="left">Github Stats:</h3>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yash-vrdhan&show_icons=true&locale=en&layout=compact&theme=dark" alt="yashsingh14" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yash-vrdhan&show_icons=true&locale=en&theme=dark" alt="yashsingh14" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yash-vrdhan&theme=dark" alt="yashsingh14" /></p>
-
-## 📝 Education
-
-- **Chandigarh University** (2021 - 2025)
-  - BE- CSE | CGPA: 8.37
-
-## 🛠 Skills & Abilities
-
-- **Programming Languages and Database**: C++, JAVA, Python, SQL, MongoDB
-- **Web Technologies**: HTML5, CSS3, JavaScript
-- **Frameworks**: Express.js, React.js, Node.js, Bootstrap
-- **Technical Skills**: Machine Learning
-- **Soft Skills**: Team Coordination, Project Management, Active Listening, Problem-solving
-
-## 📜 Certifications
-
-- **IBM Full Stack Software Developer (2023)**
-- **"Social Network" ELITE certificate by NPTEL (IIT Madras) (2024)**
-
-## 🚀 Projects
-
-- **Tripti | Meal Prediction Model for Food Waste Reduction** (2024)
-  - Designing "Poshan," a Python-based ML model for hostel meal demand prediction
-  - Researching advanced data science techniques to optimize model accuracy and efficiency
-  - Aiming to reduce food waste in campus dining facilities through predictive analytics
-
-- **Way2Heal | Healthcare Website** (2024)
-  - Architecting a robust backend system using MERN stack to handle multiple user requests
-  - Developing RESTful APIs for efficient frontend-backend communication
-  - Focusing on data encryption to ensure compliance with healthcare data protection standards
-
-- **witNotes | Collaborative Note-taking Web App** (2024)
-  - Conceptualizing a collaborative note-taking web app using Google OAuth, Socket.io, and GitHub API
-  - Planning real-time collaboration features to enhance user engagement
-  - Strategizing app performance optimization for faster load times and reduced server costs
+- **Chandigarh University**, B.E. Computer Science Engineering (2021–2025), CGPA 8.54
+- IBM Full Stack Software Developer (2023)
+- "Social Network" ELITE certificate, NPTEL, IIT Madras (2024)
 
 ## 🏆 Achievements
 
-- Winner of **Impact-a-Thon 2024** (24-hour hackathon) at IIIT Delhi, competing against 50+ teams
-- First author of Scopus-indexed research paper "Research on Ethical Hacking," cited by 10+ academics
-- Top 12 finalist among 200+ teams in **DevCreate Hackathon** by Google Developer Group Jalandhar
-- Presented paper at **Twelfth International Conference ComNet** by ACEECom, 2022, attended by 500+ professionals
+- Winner of **Impact-a-Thon 2024** (24-hour hackathon) at IIIT Delhi, among 50+ teams
+- First author of Scopus-indexed paper "Research on Ethical Hacking," cited by 10+ academics
+- Top 12 finalist among 200+ teams at **DevCreate Hackathon** by Google Developer Group Jalandhar
+- Presented a paper at the **Twelfth International Conference ComNet** (ACEECom, 2022)
 
----
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yash-vrdhan&show_icons=true&theme=dark" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yash-vrdhan&layout=compact&theme=dark" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=yash-vrdhan&theme=dark" alt="GitHub streak" />
+</p>
